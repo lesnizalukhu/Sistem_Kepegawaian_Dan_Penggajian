@@ -1,0 +1,120 @@
+{
+  "pegawai": {
+    "100001": {
+      "nama": "Lesni",
+      "pin": "1234",
+      "departemen": "Keuangan",
+      "golongan": "II",
+      "masa_kerja": 6,
+      "absensi": [
+        {"tanggal": "02-11-2026", "status": "Hadir", "keterangan": ""},
+        {"tanggal": "03-11-2026", "status": "Terlambat", "keterangan": "Macet di jalan"},
+        {"tanggal": "04-11-2026", "status": "Izin", "keterangan": "Keperluan keluarga"}
+      ],
+      "pelanggaran": [
+        {"jenis": "Terlambat masuk", "denda": 50000, "catatan": "Terlambat 30 menit"}
+      ]
+    },
+    "100002": {
+      "nama": "Krisna",
+      "pin": "2345",
+      "departemen": "Kredit",
+      "golongan": "III",
+      "masa_kerja": 11,
+      "absensi": [
+        {"tanggal": "02-11-2026", "status": "Hadir", "keterangan": ""},
+        {"tanggal": "05-11-2026", "status": "Sakit", "keterangan": "Surat dokter terlampir"}
+      ],
+      "pelanggaran": []
+    },
+    "100003": {
+      "nama": "Serlin",
+      "pin": "3456",
+      "departemen": "Operasional",
+      "golongan": "I",
+      "masa_kerja": 3,
+      "absensi": [
+        {"tanggal": "02-11-2026", "status": "Alpa", "keterangan": "Tanpa keterangan"},
+        {"tanggal": "03-11-2026", "status": "Terlambat", "keterangan": ""}
+      ],
+      "pelanggaran": [
+        {"jenis": "Terlambat masuk", "denda": 50000, "catatan": ""},
+        {"jenis": "Tidak memakai seragam / ID card", "denda": 25000, "catatan": "ID card tertinggal"},
+        {"jenis": "Melanggar SOP kerja", "denda": 250000, "catatan": "Tidak mengikuti prosedur penutupan kas"}
+      ]
+    },
+    "100004": {
+      "nama": "Jenni",
+      "pin": "4567",
+      "departemen": "Keuangan",
+      "golongan": "IV",
+      "masa_kerja": 15,
+      "absensi": [
+        {"tanggal": "02-11-2026", "status": "Hadir", "keterangan": ""}
+      ],
+      "pelanggaran": []
+    },
+    "100005": {
+      "nama": "Nefi",
+      "pin": "5678",
+      "departemen": "Kredit",
+      "golongan": "II",
+      "masa_kerja": 2,
+      "absensi": [],
+      "pelanggaran": []
+    }
+  },
+  "pengajuan_lembur": [
+    {
+      "no": 1,
+      "id_peg": "100001",
+      "tanggal": "10-11-2026",
+      "jam": 3,
+      "libur": false,
+      "alasan": "Menyelesaikan laporan akhir bulan",
+      "status": "Disetujui"
+    },
+    {
+      "no": 2,
+      "id_peg": "100002",
+      "tanggal": "15-11-2026",
+      "jam": 4,
+      "libur": true,
+      "alasan": "Audit kredit nasabah",
+      "status": "Disetujui"
+    },
+    {
+      "no": 3,
+      "id_peg": "100005",
+      "tanggal": "20-11-2026",
+      "jam": 2,
+      "libur": false,
+      "alasan": "Input data pinjaman",
+      "status": "Menunggu"
+    },
+    {
+      "no": 4,
+      "id_peg": "100003",
+      "tanggal": "22-11-2026",
+      "jam": 4,
+      "libur": true,
+      "alasan": "Rekonsiliasi transaksi harian",
+      "status": "Ditolak"
+    }
+  ],
+  "riwayat": [
+    "Tambah pegawai 100001 (Lesni)",
+    "Tambah pegawai 100002 (Krisna)",
+    "Tambah pegawai 100003 (Serlin)",
+    "Tambah pegawai 100004 (Jenni)",
+    "Tambah pegawai 100005 (Nefi)",
+    "Admin mencatat absensi 100001: Hadir (02-11-2026)",
+    "Pelanggaran 100001: Terlambat masuk",
+    "100001 mengajukan lembur #1",
+    "Setujui lembur #1",
+    "100002 mengajukan lembur #2",
+    "Setujui lembur #2",
+    "100003 mengajukan lembur #4",
+    "Tolak lembur #4"
+  ]
+}
